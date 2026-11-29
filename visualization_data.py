@@ -98,3 +98,19 @@ plt.savefig("visualizations/book_price_distribution.png")
 
 # Display the chart
 plt.show()
+
+# Create a scatter plot of book price vs. user rating
+plt.figure(figsize=(8, 5))
+plt.scatter(books["Price"], books["User Rating"], alpha=0.5)
+
+# Add title and labels
+plt.title("Relationship Between Book Price and User Rating")
+plt.xlabel("Book Price ($)")
+plt.ylabel("User Rating")
+
+# Save the chart
+plt.tight_layout()
+plt.savefig("visualizations/price_vs_rating.png")
+
+# Display the chart
+plt.show()

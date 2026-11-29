@@ -82,3 +82,19 @@ plt.savefig("visualizations/average_price_by_genre.png")
 
 # Display the chart
 plt.show()
+
+# Create a histogram of book prices
+plt.figure(figsize=(8, 5))
+plt.hist(books["Price"], bins=15, edgecolor="black")
+
+# Add title and labels
+plt.title("Distribution of Amazon Bestselling Book Prices")
+plt.xlabel("Book Price ($)")
+plt.ylabel("Number of Books")
+
+# Save the chart
+plt.tight_layout()
+plt.savefig("visualizations/book_price_distribution.png")
+
+# Display the chart
+plt.show()

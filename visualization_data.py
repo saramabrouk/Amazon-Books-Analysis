@@ -114,3 +114,22 @@ plt.savefig("visualizations/price_vs_rating.png")
 
 # Display the chart
 plt.show()
+
+# Calculate average user rating for each year
+yearly_ratings = books.groupby("Year")["User Rating"].mean()
+
+# Create a line chart
+plt.figure(figsize=(10, 5))
+plt.plot(yearly_ratings.index, yearly_ratings.values, marker="o")
+
+# Add title and labels
+plt.title("Average User Rating Over Time")
+plt.xlabel("Year")
+plt.ylabel("Average User Rating")
+
+# Save the chart
+plt.tight_layout()
+plt.savefig("visualizations/average_rating_over_time.png")
+
+# Display the chart
+plt.show()

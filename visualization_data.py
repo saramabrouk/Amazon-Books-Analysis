@@ -18,6 +18,7 @@ plt.ylabel("Number of Books")
 
 # Display the chart
 plt.tight_layout()
+plt.savefig("visualizations/books_by_genre.png")
 plt.show()
 
 # Calculate average rating by genre

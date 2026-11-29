@@ -63,3 +63,22 @@ plt.savefig("visualizations/top_10_authors.png")
 
 # Display the chart
 plt.show()
+
+# Calculate average price by genre
+average_prices = books.groupby("Genre")["Price"].mean()
+
+# Create a bar chart
+plt.figure(figsize=(8, 5))
+average_prices.plot(kind="bar")
+
+# Add title and labels
+plt.title("Average Book Price by Genre")
+plt.xlabel("Genre")
+plt.ylabel("Average Price ($)")
+
+# Save the chart
+plt.tight_layout()
+plt.savefig("visualizations/average_price_by_genre.png")
+
+# Display the chart
+plt.show()

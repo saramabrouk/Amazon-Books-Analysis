@@ -19,3 +19,25 @@ plt.ylabel("Number of Books")
 # Display the chart
 plt.tight_layout()
 plt.show()
+
+# Calculate average rating by genre
+average_ratings = books.groupby("Genre")["User Rating"].mean()
+
+# Create a bar chart
+plt.figure(figsize=(8, 5))
+average_ratings.plot(kind="bar")
+
+# Add title and labels
+plt.title("Average User Rating by Genre")
+plt.xlabel("Genre")
+plt.ylabel("Average User Rating")
+
+# Set the y-axis range
+plt.ylim(0, 5)
+
+# Save the chart
+plt.tight_layout()
+plt.savefig("visualizations/average_rating_by_genre.png")
+
+# Display the chart
+plt.show()

@@ -41,3 +41,25 @@ plt.savefig("visualizations/average_rating_by_genre.png")
 
 # Display the chart
 plt.show()
+
+# Count the number of books for each author
+author_counts = books["Author"].value_counts()
+
+# Select the top 10 authors
+top_10_authors = author_counts.head(10)
+
+# Create a horizontal bar chart
+plt.figure(figsize=(10, 6))
+top_10_authors.sort_values().plot(kind="barh")
+
+# Add title and labels
+plt.title("Top 10 Authors with the Most Bestselling Books")
+plt.xlabel("Number of Books")
+plt.ylabel("Author")
+
+# Save the chart
+plt.tight_layout()
+plt.savefig("visualizations/top_10_authors.png")
+
+# Display the chart
+plt.show()
